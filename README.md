@@ -1,4 +1,4 @@
-<img src="./horizon.svg" width="100%" alt="Sushant Baarna — Machine learning and AI apps · India">
+<img src="./hero.svg" width="100%" alt="Sushant Baarna — Machine learning and AI applications · India. A pixel cat watches the moon over a neon skyline.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sushant-baarna/">LinkedIn</a> &nbsp; · &nbsp;
@@ -6,22 +6,12 @@
   <a href="https://github.com/SushantBaarna?tab=repositories">All repositories</a>
 </p>
 
-I'm Sushant, an aspiring data scientist from India. I like working on both sides of an AI app, from training and evaluating models to designing what happens when someone taps a button.
+I'm Sushant, an aspiring data scientist from India. I build AI apps and experiment with machine learning.
 
-## Selected projects
+<img src="./stack.svg" width="100%" alt="Toolkit — Python, SQL, pandas, scikit-learn, React and Git">
 
-### [SnapSolve ↗](https://github.com/SushantBaarna/StudyAi)
+<a href="https://github.com/SushantBaarna/StudyAi"><img src="./snap.svg" width="100%" alt="SnapSolve — Photograph a question and get an answer from AI. Built with React Native and Expo. View repository."></a>
 
-Take a photo of a question or pick several from your library. SnapSolve sends them to OpenAI or Gemini in parallel and keeps the answers together so you can keep shooting without losing your place.
+<a href="https://github.com/SushantBaarna/dvc-ML-demo-AIOps"><img src="./ml.svg" width="100%" alt="ML pipeline — Track data splits, training and evaluation scores with Python and DVC. View repository."></a>
 
-`React Native` · `Expo` · `Node.js` &nbsp; [Explore the iPhone app →](https://github.com/SushantBaarna/StudyAi/tree/main/mobile)
-
-### [Reproducible ML pipeline ↗](https://github.com/SushantBaarna/dvc-ML-demo-AIOps)
-
-What changes when you tune an Elastic Net model? This demo uses DVC to track the steps from raw data to evaluation scores, with the train/test split and model settings in a single parameter file.
-
-`Python` · `DVC` · `Elastic Net` &nbsp; [See the four pipeline stages →](https://github.com/SushantBaarna/dvc-ML-demo-AIOps/blob/main/dvc.yaml)
-
----
-
-**Away from the keyboard** &nbsp; I’m usually playing football or gaming.
+<a href="https://github.com/SushantBaarna?tab=repositories"><img src="./foot.svg" width="100%" alt="Offline I enjoy football and gaming. Continue to all my repositories."></a>
