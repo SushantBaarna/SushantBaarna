@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="324" viewBox="0 0 480 216" role="img" aria-label="Movie Recommender — Content-based recommendation engine">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1438"/>
+      <stop offset="100%" stop-color="#080c24"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#283170" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="1" y="1" width="478" height="214" rx="13" fill="url(#cbg)" stroke="#232b66" stroke-width="1.3"/>
+  <rect x="1" y="16" width="3.5" height="184" rx="1.75" fill="#a493ff"/>
+
+  <!-- Artwork Backdrop Grid on Right -->
+  <rect x="334" y="14" width="132" height="124" rx="10" fill="#0b102d" stroke="#1e265c" stroke-width="1"/>
+  <rect x="336" y="16" width="128" height="120" rx="9" fill="url(#dots)"/>
+
+  <!-- Top Eyebrow + Status Pill -->
+  <text x="22" y="29" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" fill="#a493ff" letter-spacing="1.2">03 // RECOMMENDER</text>
+  <rect x="228" y="16" width="92" height="18" rx="9" fill="#a493ff" fill-opacity="0.14" stroke="#a493ff" stroke-width="0.9" stroke-opacity="0.6"/>
+  <text x="274" y="28" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8.5" font-weight="700" fill="#a493ff" text-anchor="middle" letter-spacing="0.8">COSINE SIM</text>
+
+  <!-- Title & Wrapped Description (strictly <= 318px right edge) -->
+  <text x="22" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="800" fill="#fff5da" letter-spacing="-0.3">Movie Recommender</text>
+    <text x="22" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ebeaff">Content-based recommendation engine</text>
+  <text x="22" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#989ec9">ranking similar films via vectorized</text>
+  <text x="22" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#989ec9">metadata tags and cosine similarity.</text>
+
+  <!-- Animated Mini-Illustration (inside x=334..466, y=14..138) -->
+  <g>
+  <!-- Radar Rings -->
+  <circle cx="399" cy="78" r="44" fill="none" stroke="#242d6b" stroke-width="1" stroke-dasharray="3 3"/>
+  <circle cx="399" cy="78" r="26" fill="none" stroke="#313d8c" stroke-width="1"/>
+  <!-- Similarity Vectors -->
+  <line x1="399" y1="78" x2="436" y2="46" stroke="#a493ff" stroke-width="1.6"/>
+  <line x1="399" y1="78" x2="441" y2="96" stroke="#68ffe1" stroke-width="1.4"/>
+  <line x1="399" y1="78" x2="360" y2="52" stroke="#ff76ae" stroke-width="1.3"/>
+  <!-- Pulsing Central Query Film Node -->
+  <circle cx="399" cy="78" r="10" fill="#a493ff" opacity="0.25">
+    <animate attributeName="r" values="8;16;8" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="399" cy="78" r="5.5" fill="#ffd473"/>
+  <!-- Candidate Movie Nodes + Cosine Match Scores -->
+  <circle cx="436" cy="46" r="4.2" fill="#68ffe1"/>
+  <text x="434" y="37" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8.5" font-weight="700" fill="#68ffe1" text-anchor="middle">96%</text>
+  <circle cx="441" cy="96" r="3.8" fill="#a493ff"/>
+  <text x="442" y="111" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#a493ff" text-anchor="middle">91%</text>
+  <circle cx="360" cy="52" r="3.8" fill="#ff76ae"/>
+  <text x="358" y="43" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#ff76ae" text-anchor="middle">88%</text>
+</g>
+
+  <!-- Tech Stack Chips -->
+  <g>
+        <rect x="22.0" y="150" width="56.4" height="21" rx="5" fill="#161d4f" stroke="#2a357a" stroke-width="0.9"/><text x="50.2" y="164" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" fill="#ebeaff" text-anchor="middle">Python</text>
+    <rect x="85.4" y="150" width="56.4" height="21" rx="5" fill="#161d4f" stroke="#2a357a" stroke-width="0.9"/><text x="113.6" y="164" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" fill="#ebeaff" text-anchor="middle">Pandas</text>
+    <rect x="148.8" y="150" width="88.4" height="21" rx="5" fill="#161d4f" stroke="#2a357a" stroke-width="0.9"/><text x="193.0" y="164" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" fill="#ebeaff" text-anchor="middle">NLP Vectors</text>
+    <rect x="244.2" y="150" width="62.8" height="21" rx="5" fill="#161d4f" stroke="#2a357a" stroke-width="0.9"/><text x="275.6" y="164" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" fill="#ebeaff" text-anchor="middle">Jupyter</text>
+  </g>
+
+  <!-- Bottom Divider + CTA -->
+  <line x1="22" y1="183" x2="458" y2="183" stroke="#1b2254" stroke-width="1"/>
+  <text x="22" y="201" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#a493ff" letter-spacing="1.2">OPEN REPOSITORY</text>
+  <text x="458" y="201" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="11" font-weight="700" fill="#a493ff" text-anchor="end">→</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="54" viewBox="0 0 960 36" role="img" aria-label="GITHUB TELEMETRY &amp; ACTIVITY LOG">
+  <rect x="1" y="2" width="958" height="32" rx="8" fill="#090d26" stroke="#232b66" stroke-width="1"/>
+  <rect x="1" y="8" width="3.5" height="20" rx="1.75" fill="#ff76ae"/>
+  <text x="18" y="22" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="10.5" font-weight="700" fill="#ff76ae" letter-spacing="1.6">SECTOR 02 //</text>
+  <text x="132" y="22" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="10.5" font-weight="700" fill="#fff5da" letter-spacing="1.4">GITHUB TELEMETRY &amp; ACTIVITY LOG</text>
+  <line x1="395" y1="18" x2="800" y2="18" stroke="#1c2357" stroke-width="1" stroke-dasharray="4 4"/>
+  <circle cx="822" cy="18" r="3" fill="#ff76ae">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="942" y="22" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" fill="#989ec9" text-anchor="end" letter-spacing="1.2">LIVE SYNC</text>
+</svg>
