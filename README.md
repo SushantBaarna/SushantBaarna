@@ -15,3 +15,11 @@ I'm Sushant, an aspiring data scientist from India. I build AI apps and experime
 <a href="https://github.com/SushantBaarna/dvc-ML-demo-AIOps"><img src="./ml.svg" width="100%" alt="ML pipeline — Track data splits, training and evaluation scores with Python and DVC. View repository."></a>
 
 <a href="https://github.com/SushantBaarna?tab=repositories"><img src="./foot.svg" width="100%" alt="Offline I enjoy football and gaming. Continue to all my repositories."></a>
+
+## GitHub activity
+
+<img src="https://streak-stats.demolab.com?user=SushantBaarna&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="100%">
+
+<img src="https://rakshit-github-readme-stats.vercel.app/api?username=SushantBaarna&show_icons=true&theme=tokyonight&hide_border=true" alt="Sushant's GitHub stats" width="49%"> <img src="https://rakshit-github-readme-stats.vercel.app/api/top-langs/?username=SushantBaarna&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" width="49%">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SushantBaarna&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph" width="100%">
