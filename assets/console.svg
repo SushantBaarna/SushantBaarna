@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="456" viewBox="0 0 960 304" role="img" aria-label="Sushant Baarna — Terminal profile and live AI pipeline lattice">
+  <defs>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1030"/>
+      <stop offset="100%" stop-color="#070a1f"/>
+    </linearGradient>
+    <linearGradient id="term-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#11163b"/>
+      <stop offset="100%" stop-color="#0b0f29"/>
+    </linearGradient>
+    <linearGradient id="scan-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#68ffe1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#68ffe1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#68ffe1" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo-c" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#68ffe1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#68ffe1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo-v" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a493ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a493ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo-p" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ff76ae" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff76ae" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo-g" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffd473" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffd473" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="lattice-clip">
+      <rect x="518" y="46" width="424" height="240" rx="10"/>
+    </clipPath>
+    <path id="e1" d="M 566 86 L 686 74"/>
+    <path id="e2" d="M 566 86 L 686 146"/>
+    <path id="e3" d="M 566 158 L 686 146"/>
+    <path id="e4" d="M 566 158 L 686 218"/>
+    <path id="e5" d="M 566 230 L 686 74"/>
+    <path id="e6" d="M 566 230 L 686 218"/>
+    <path id="e7" d="M 686 74 L 804 108"/>
+    <path id="e8" d="M 686 146 L 804 108"/>
+    <path id="e9" d="M 686 146 L 804 196"/>
+    <path id="e10" d="M 686 218 L 804 196"/>
+    <path id="e11" d="M 686 218 L 804 108"/>
+    <path id="e12" d="M 804 108 L 906 152"/>
+    <path id="e13" d="M 804 196 L 906 152"/>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="958" height="302" rx="14" fill="url(#stage)" stroke="#232b66" stroke-width="1.4"/>
+  <!-- Arcade Neon Left Spine -->
+  <rect x="1" y="18" width="3.5" height="268" rx="1.75" fill="#68ffe1"/>
+
+  <!-- ===================== LEFT PANE: ZSH TERMINAL SESSION ===================== -->
+  <rect x="18" y="16" width="484" height="272" rx="11" fill="url(#term-bg)" stroke="#232b66" stroke-width="1"/>
+  <!-- Window Header -->
+  <path d="M18 27a11 11 0 0 1 11-11h462a11 11 0 0 1 11 11v19H18z" fill="#161d4a"/>
+  <line x1="18" y1="46" x2="502" y2="46" stroke="#252e6e" stroke-width="1"/>
+  <circle cx="36" cy="31" r="5" fill="#ff5f56"/>
+  <circle cx="53" cy="31" r="5" fill="#ffbd2e"/>
+  <circle cx="70" cy="31" r="5" fill="#27c93f"/>
+  <text x="260" y="35" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="10.5" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="1">sushant@india: ~/ai-lab (zsh)</text>
+
+  <!-- Terminal Commands & Output -->
+  <g font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="11.5">
+    <!-- Command 1 -->
+    <text x="34" y="72">
+      <tspan fill="#ff76ae" font-weight="700">sushant@india</tspan><tspan fill="#989ec9">:</tspan><tspan fill="#68ffe1">~</tspan><tspan fill="#989ec9">$ </tspan><tspan fill="#fff5da" font-weight="700">whoami --profile</tspan>
+    </text>
+    <text x="34" y="93" fill="#ebeaff">
+      <tspan fill="#68ffe1">→ </tspan><tspan font-weight="700" fill="#fff5da">Sushant Baarna</tspan><tspan fill="#989ec9"> · Aspiring Data Scientist (India)</tspan>
+    </text>
+    <text x="48" y="112" fill="#989ec9" font-size="11">Building practical AI apps &amp; reproducible ML pipelines.</text>
+
+    <!-- Command 2 -->
+    <text x="34" y="142">
+      <tspan fill="#ff76ae" font-weight="700">sushant@india</tspan><tspan fill="#989ec9">:</tspan><tspan fill="#68ffe1">~</tspan><tspan fill="#989ec9">$ </tspan><tspan fill="#fff5da" font-weight="700">cat current_quest.yml</tspan>
+    </text>
+    <text x="34" y="163">
+      <tspan fill="#a493ff">shipping</tspan><tspan fill="#989ec9">:  </tspan><tspan fill="#ffd473">"SnapSolve — Mobile AI Question Solver"</tspan>
+    </text>
+    <text x="34" y="182">
+      <tspan fill="#a493ff">exploring</tspan><tspan fill="#989ec9">: </tspan><tspan fill="#ebeaff">"Multimodal LLMs, DVC MLOps &amp; Recommenders"</tspan>
+    </text>
+    <text x="34" y="201">
+      <tspan fill="#a493ff">stack</tspan><tspan fill="#989ec9">:     </tspan><tspan fill="#68ffe1">[Python, Scikit-learn, React Native, TypeScript]</tspan>
+    </text>
+    <text x="34" y="220">
+      <tspan fill="#a493ff">offline</tspan><tspan fill="#989ec9">:   </tspan><tspan fill="#ebeaff">"Football pitches &amp; late-night gaming"</tspan>
+    </text>
+
+    <!-- Live Prompt + Blinking Cursor -->
+    <text x="34" y="254">
+      <tspan fill="#ff76ae" font-weight="700">sushant@india</tspan><tspan fill="#989ec9">:</tspan><tspan fill="#68ffe1">~</tspan><tspan fill="#989ec9">$ </tspan><tspan fill="#fff5da">open --collaborate</tspan>
+    </text>
+    <rect x="205" y="242" width="8" height="14" fill="#68ffe1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- ===================== RIGHT PANE: NEURAL PULSE LATTICE ===================== -->
+  <rect x="518" y="16" width="424" height="272" rx="11" fill="#0b0f2a" stroke="#232b66" stroke-width="1"/>
+  <!-- Lattice Header Bar -->
+  <path d="M518 27a11 11 0 0 1 11-11h402a11 11 0 0 1 11 11v19H518z" fill="#161d4a"/>
+  <line x1="518" y1="46" x2="942" y2="46" stroke="#252e6e" stroke-width="1"/>
+  <circle cx="536" cy="31" r="4" fill="#68ffe1">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="548" y="35" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#68ffe1" letter-spacing="1.4">NEURAL PIPELINE · LIVE SIGNAL</text>
+  <text x="926" y="35" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="9.5" font-weight="700" fill="#ff76ae" text-anchor="end" letter-spacing="1">9 NODES</text>
+
+  <!-- Subtle Coordinate Grid inside Right Pane -->
+  <g clip-path="url(#lattice-clip)">
+    <g stroke="#161e4a" stroke-width="0.7">
+      <line x1="518" y1="92" x2="942" y2="92"/>
+      <line x1="518" y1="146" x2="942" y2="146"/>
+      <line x1="518" y1="200" x2="942" y2="200"/>
+      <line x1="518" y1="254" x2="942" y2="254"/>
+      <line x1="566" y1="46" x2="566" y2="288"/>
+      <line x1="686" y1="46" x2="686" y2="288"/>
+      <line x1="804" y1="46" x2="804" y2="288"/>
+      <line x1="906" y1="46" x2="906" y2="288"/>
+    </g>
+
+    <!-- Vertical Radar Scan Band -->
+    <rect x="518" y="-80" width="424" height="80" fill="url(#scan-band)">
+      <animate attributeName="y" values="40;288;40" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Pipeline Edges -->
+    <g stroke="#29347a" stroke-width="1.25" fill="none">
+    <use href="#e1" xlink:href="#e1"/>
+    <use href="#e2" xlink:href="#e2"/>
+    <use href="#e3" xlink:href="#e3"/>
+    <use href="#e4" xlink:href="#e4"/>
+    <use href="#e5" xlink:href="#e5"/>
+    <use href="#e6" xlink:href="#e6"/>
+    <use href="#e7" xlink:href="#e7"/>
+    <use href="#e8" xlink:href="#e8"/>
+    <use href="#e9" xlink:href="#e9"/>
+    <use href="#e10" xlink:href="#e10"/>
+    <use href="#e11" xlink:href="#e11"/>
+    <use href="#e12" xlink:href="#e12"/>
+    <use href="#e13" xlink:href="#e13"/>
+    </g>
+
+    <!-- Travelling Signal Pulses -->
+    <g>
+    <circle r="3.2" fill="#68ffe1" filter="url(#glow)">
+      <animateMotion dur="2.8s" begin="0s" repeatCount="indefinite">
+        <mpath href="#e1" xlink:href="#e1"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.8s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#a493ff" filter="url(#glow)">
+      <animateMotion dur="3.2s" begin="0.6s" repeatCount="indefinite">
+        <mpath href="#e3" xlink:href="#e3"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.2s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#68ffe1" filter="url(#glow)">
+      <animateMotion dur="3.0s" begin="1.1s" repeatCount="indefinite">
+        <mpath href="#e6" xlink:href="#e6"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.0s" begin="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#ff76ae" filter="url(#glow)">
+      <animateMotion dur="2.5s" begin="0.4s" repeatCount="indefinite">
+        <mpath href="#e7" xlink:href="#e7"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.5s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#ff76ae" filter="url(#glow)">
+      <animateMotion dur="2.9s" begin="1.4s" repeatCount="indefinite">
+        <mpath href="#e9" xlink:href="#e9"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.9s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#a493ff" filter="url(#glow)">
+      <animateMotion dur="3.4s" begin="0.2s" repeatCount="indefinite">
+        <mpath href="#e10" xlink:href="#e10"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.4s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#ffd473" filter="url(#glow)">
+      <animateMotion dur="2.3s" begin="0.9s" repeatCount="indefinite">
+        <mpath href="#e12" xlink:href="#e12"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.3s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#ffd473" filter="url(#glow)">
+      <animateMotion dur="2.6s" begin="1.7s" repeatCount="indefinite">
+        <mpath href="#e13" xlink:href="#e13"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.6s" begin="1.7s" repeatCount="indefinite"/>
+    </circle>
+    </g>
+
+    <!-- Breathing Nodes -->
+    <g>
+      <circle cx="566" cy="86" r="13" fill="url(#halo-c)">
+        <animate attributeName="r" values="11;19;11" dur="2.60s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="566" cy="86" r="4.5" fill="#090d26" stroke="#68ffe1" stroke-width="2"/>
+      <circle cx="566" cy="86" r="1.8" fill="#fff5da"/>
+      <text x="566" y="104" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">CAMERA</text>
+    </g>
+    <g>
+      <circle cx="566" cy="158" r="13" fill="url(#halo-c)">
+        <animate attributeName="r" values="11;19;11" dur="3.05s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="566" cy="158" r="4.5" fill="#090d26" stroke="#68ffe1" stroke-width="2"/>
+      <circle cx="566" cy="158" r="1.8" fill="#fff5da"/>
+      <text x="566" y="176" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">DATASET</text>
+    </g>
+    <g>
+      <circle cx="566" cy="230" r="13" fill="url(#halo-c)">
+        <animate attributeName="r" values="11;19;11" dur="3.50s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="566" cy="230" r="4.5" fill="#090d26" stroke="#68ffe1" stroke-width="2"/>
+      <circle cx="566" cy="230" r="1.8" fill="#fff5da"/>
+      <text x="566" y="248" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">QUERY</text>
+    </g>
+    <g>
+      <circle cx="686" cy="74" r="13" fill="url(#halo-v)">
+        <animate attributeName="r" values="11;19;11" dur="3.95s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="686" cy="74" r="4.5" fill="#090d26" stroke="#a493ff" stroke-width="2"/>
+      <circle cx="686" cy="74" r="1.8" fill="#fff5da"/>
+      <text x="686" y="92" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">VISION</text>
+    </g>
+    <g>
+      <circle cx="686" cy="146" r="13" fill="url(#halo-v)">
+        <animate attributeName="r" values="11;19;11" dur="2.60s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="686" cy="146" r="4.5" fill="#090d26" stroke="#a493ff" stroke-width="2"/>
+      <circle cx="686" cy="146" r="1.8" fill="#fff5da"/>
+      <text x="686" y="164" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">FEATURES</text>
+    </g>
+    <g>
+      <circle cx="686" cy="218" r="13" fill="url(#halo-v)">
+        <animate attributeName="r" values="11;19;11" dur="3.05s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="686" cy="218" r="4.5" fill="#090d26" stroke="#a493ff" stroke-width="2"/>
+      <circle cx="686" cy="218" r="1.8" fill="#fff5da"/>
+      <text x="686" y="236" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">VECTORS</text>
+    </g>
+    <g>
+      <circle cx="804" cy="108" r="13" fill="url(#halo-p)">
+        <animate attributeName="r" values="11;19;11" dur="3.50s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="804" cy="108" r="4.5" fill="#090d26" stroke="#ff76ae" stroke-width="2"/>
+      <circle cx="804" cy="108" r="1.8" fill="#fff5da"/>
+      <text x="804" y="126" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">LLM / API</text>
+    </g>
+    <g>
+      <circle cx="804" cy="196" r="13" fill="url(#halo-p)">
+        <animate attributeName="r" values="11;19;11" dur="3.95s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="804" cy="196" r="4.5" fill="#090d26" stroke="#ff76ae" stroke-width="2"/>
+      <circle cx="804" cy="196" r="1.8" fill="#fff5da"/>
+      <text x="804" y="214" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">ML / DVC</text>
+    </g>
+    <g>
+      <circle cx="906" cy="152" r="13" fill="url(#halo-g)">
+        <animate attributeName="r" values="11;19;11" dur="2.60s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="906" cy="152" r="4.5" fill="#090d26" stroke="#ffd473" stroke-width="2"/>
+      <circle cx="906" cy="152" r="1.8" fill="#fff5da"/>
+      <text x="906" y="170" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="700" fill="#989ec9" text-anchor="middle" letter-spacing="0.6">SHIP</text>
+    </g>
+  </g>
+
+  <!-- Bottom Micro Telemetry Strip inside Right Pane -->
+  <rect x="530" y="256" width="400" height="22" rx="5" fill="#11173d" stroke="#222b66" stroke-width="0.8"/>
+  <text x="542" y="270" font-family="Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#989ec9" letter-spacing="0.8">FLOW: RAW INPUT → FEATURE VECTORS → ML/LLM → PRODUCTION APP</text>
+</svg>
