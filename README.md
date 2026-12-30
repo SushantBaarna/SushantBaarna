@@ -66,13 +66,11 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SushantBaarna&bg_color=090d26&color=68ffe1&line=ff76ae&point=fff5da&area=true&area_color=a493ff&custom_title=Contribution%20Activity%20Pulse&radius=12&hide_border=false&border_color=232b66" width="100%" alt="GitHub Contribution Activity Graph" />
 
-<!-- Note: Once .github/workflows/snake.yml runs on GitHub Actions, uncomment below to enable the daily Neon Contribution Snake!
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SushantBaarna/SushantBaarna/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SushantBaarna/SushantBaarna/output/github-snake.svg" />
   <img alt="Synthwave contribution snake" src="https://raw.githubusercontent.com/SushantBaarna/SushantBaarna/output/github-snake-dark.svg" width="100%" />
 </picture>
--->
 
 <br/>
 
